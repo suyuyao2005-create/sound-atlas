@@ -1,2 +1,33 @@
-# sound-atlas
-小众哥丫够燥的｜中文音乐史互动地图。沿着流派、作品与音乐人的关联，从巴洛克走到爵士、摇滚和电子乐，边读边找下一张唱片。
+# 小众哥丫够燥的
+
+**从巴赫到后摇，中间到底隔了几张唱片？**
+
+拿《哥德堡变奏曲》和 Mogwai 试了一次。地图说，只隔一张。
+
+[**打开音乐地图**](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/)　·　[看看这条路怎么走](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#path/c_gold/postrock)　·　[直接翻唱片](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#records)
+
+[![音乐史地图：流派按年代交错，点开节点能看前后关系和推荐唱片](atlas.jpg)](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/)
+
+### 同一句话，重复多少遍才会让人起鸡皮疙瘩？
+
+| [巴赫 · 哥德堡变奏曲](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#map/c_gold) | [Steve Reich · Piano Phase](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#map/minimal) | [Mogwai · Mogwai Fear Satan](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#map/postrock) |
+| :--- | :--- | :--- |
+| <img src="covers/c_gold.jpg" width="198" alt="哥德堡变奏曲选版"> | <img src="covers/minimal.jpg" width="198" alt="Piano Phase 选版"> | <img src="covers/postrock.jpg" width="198" alt="Mogwai Young Team"> |
+| 先放过右手那一串漂亮的音。换了三十次花样，底下那副和声骨架还在。 | 两架钢琴起初弹着同一句。一个人悄悄快了一点，你突然听到了一条谁都没弹过的旋律。 | 吉他好像没走多远。等音墙退下去，听见那支长笛，再等吉他涌回来。 |
+
+这条线连的是三种让重复变得好听的办法。至于巴赫是不是后摇鼻祖，咱们先别替他报名。
+
+### 今晚从哪儿开始？
+
+- **[从美足到国足，绕道东京](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#trail/32/0)**　American Football、toe、Chinese Football。两把清音吉他一响，为什么有人听见失恋，有人开始数拍子？
+- **[从蓝调弯音到 Fusion](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#trail/36/0)**　一路跟着独奏走。等乐队插上电，听听贝斯怎么把主角的位置抢了。
+- **[两部巴赫，四次换手](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#trail/34/0)**　从兰多夫斯卡听到古尔德，再把《平均律》交给里赫特和费舍尔。同一页谱子，能差多远？
+- **[贝多芬的最后一首钢琴奏鸣曲](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#map/classical/ps32)**　从第 32 首倒着往回翻也行。九部交响曲、五部钢协和十六部弦乐四重奏都在同一册里。
+
+站内共收录 [43 条听歌路线](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#trails)，也可以[自己挑两个点寻路](https://sound-atlas-sy.cherry-iris-6538.chatgpt.site/#path/c_gold/postrock)。图上的线有的是历史影响，有的是隔空对听，点进去能看见理由。
+
+听得杂一点，少拿歌单当简历。欢迎带着你最不服的一条连线来 [一起聊聊](https://github.com/suyuyao2005-create/sound-atlas/issues)。
+
+---
+
+© 苏偊尧 · 唱片封面与录音版权归各自权利人所有。站内提供导听与外部搜听入口。
